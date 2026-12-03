@@ -39,6 +39,7 @@ enderChestVersion = "1.1.0" #https://mymavenrepo.com/repo/SjKIru68icwwmC0qOtV7/o
 subscriptionVersion = "1.0.0" #https://mymavenrepo.com/repo/SjKIru68icwwmC0qOtV7/org/bigcraft/ServiceSubscription-api/
 buyerVersion = "2.0.0" #https://mymavenrepo.com/repo/SjKIru68icwwmC0qOtV7/org/bigcraft/KBuyer-api/
 playerCustomsVersion = "1.2.0" #https://mymavenrepo.com/repo/SjKIru68icwwmC0qOtV7/org/bigcraft/PlayerCustoms-api/
+investVersion = "1.0.0" #https://mymavenrepo.com/repo/SjKIru68icwwmC0qOtV7/org/bigcraft/Invest-api/
 
 # Implementation
 commonsIoVersion = "2.21.0" #https://mvnrepository.com/artifact/commons-io/commons-io
@@ -103,6 +104,7 @@ enderChest = { module = "org.bigcraft:SlimEnderChest-api", version.ref = "enderC
 subscription = { module = "org.bigcraft:ServiceSubscription-api", version.ref = "subscriptionVersion" }
 buyer = { module = "org.bigcraft:KBuyer-api", version.ref = "buyerVersion" }
 customs = { module = "org.bigcraft:PlayerCustoms-api", version.ref = "playerCustomsVersion" }
+invest = { module = "org.bigcraft:Invest-api", version.ref = "investVersion" }
 
 # Implementation
 commonsIo = { module = "commons-io:commons-io", version.ref = "commonsIoVersion" }
