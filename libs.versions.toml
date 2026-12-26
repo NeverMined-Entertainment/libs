@@ -40,6 +40,7 @@ subscriptionVersion = "1.0.0" #https://mymavenrepo.com/repo/SjKIru68icwwmC0qOtV7
 buyerVersion = "1.0.1" #https://mymavenrepo.com/repo/SjKIru68icwwmC0qOtV7/org/bigcraft/NBuyer-api/
 playerCustomsVersion = "1.2.0" #https://mymavenrepo.com/repo/SjKIru68icwwmC0qOtV7/org/bigcraft/PlayerCustoms-api/
 investVersion = "1.0.0" #https://mymavenrepo.com/repo/SjKIru68icwwmC0qOtV7/org/bigcraft/Invest-api/
+cavernVersion = "2.2.0" #https://mymavenrepo.com/repo/SjKIru68icwwmC0qOtV7/org/bigcraft/Cavern-api/
 
 # Implementation
 commonsIoVersion = "2.21.0" #https://mvnrepository.com/artifact/commons-io/commons-io
@@ -105,6 +106,7 @@ subscription = { module = "org.bigcraft:ServiceSubscription-api", version.ref = 
 buyer = { module = "org.bigcraft:NBuyer-api", version.ref = "buyerVersion" }
 customs = { module = "org.bigcraft:PlayerCustoms-api", version.ref = "playerCustomsVersion" }
 invest = { module = "org.bigcraft:Invest-api", version.ref = "investVersion" }
+cavern = { module = "org.bigcraft:Cavern-api", version.ref = "cavernVersion" }
 
 # Implementation
 commonsIo = { module = "commons-io:commons-io", version.ref = "commonsIoVersion" }
